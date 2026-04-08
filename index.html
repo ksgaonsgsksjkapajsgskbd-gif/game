@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>My First Game</title>
+
+<style>
+
+body{
+font-family:Arial;
+text-align:center;
+margin-top:50px;
+background:#f0f0f0;
+}
+
+.game{
+background:white;
+width:300px;
+margin:auto;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+button{
+padding:10px 20px;
+margin-top:10px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="game">
+
+<h2>🎮 Guess the Number</h2>
+
+<p>Guess number between 1 and 5</p>
+
+<input id="number" type="number">
+
+<br>
+
+<button onclick="play()">Guess</button>
+
+<p id="result"></p>
+
+</div>
+
+<script>
+
+let answer=Math.floor(Math.random()*5)+1;
+
+function play(){
+
+let user=document.getElementById("number").value;
+
+if(user==answer){
+
+document.getElementById("result").innerHTML="You win 🎉";
+
+}
+
+else{
+
+document.getElementById("result").innerHTML="Try again ❌";
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>
